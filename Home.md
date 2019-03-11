@@ -1,0 +1,1 @@
+_**NOTE:**_ Currently in Pega BI, _relation_mapping.from_field_ 
