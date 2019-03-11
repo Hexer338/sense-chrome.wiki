@@ -1,1 +1,1 @@
-_**NOTE:**_ Currently in Pega BI, _relation_mapping.from_field_ 
+_**NOTE:**_ Currently in Pega BI, _**relation_mapping.from_field**_ 
