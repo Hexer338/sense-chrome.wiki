@@ -1,1 +1,1 @@
-_**NOTE:**_ Currently in Pega BI, _**relation_mapping.from_field**_ 
+_**NOTE:**_ Currently in Pega BI, _**relation_mapping.from_field**_ of _**data_relations**_ (of data_domain) cannot be of type **_valueGroup_** or **_valueList_**. Only fields of type **_value_** are supported
